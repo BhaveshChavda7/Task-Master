@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1757314722537,
+    "title": "Bhavesh Chavda",
+    "completed": false,
+    "category": "Work",
+    "priority": "High",
+    "dueDate": "2025-09-01"
+  },
+  {
+    "id": 1757314748392,
+    "title": "Dimpal Chavda",
+    "completed": true,
+    "category": "Personal",
+    "priority": "Low",
+    "dueDate": "2025-09-03"
+  }
+]

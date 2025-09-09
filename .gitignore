@@ -1,0 +1,57 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs
+*.log
+logs/
+*.log.*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Runtime data
+*.lock-wscript
+*.tsbuildinfo
+*.rpt2_cache/
+.cache/
+.parcel-cache/
+
+# Build output
+build/
+dist/
+.next/
+out/
+.tmp/
+.temp/
+
+# Serverless
+.netlify/
+.vercel/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor directories and files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Coverage
+coverage/
+lcov-report/
+
+# Misc
+*.tgz
+*.gz
+*.zip
+*.tar
+*.bak
